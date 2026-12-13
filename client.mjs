@@ -190,7 +190,10 @@ export class PlayPulseClient {
 
 /* ---------- small shared helpers for the agents ---------- */
 
-const STOPWORDS = new Set(('a an and are as at be been but by can could did do does dont for from had has have how i im is it its just like me more my not of on or so that the their them then there these they this to too up very was we what when why will with you your app application this that with have really please use using used get got one make').split(' '));
+// English + Hinglish (Hindi in Latin script) function words. Content words
+// that are themselves complaint signals (paisa, kharab, band, ...) stay.
+const STOPWORDS = new Set(('a an and are as at be been but by can could did do does dont for from had has have how i im is it its just like me more my not of on or so that the their them then there these they this to too up very was we what when why will with you your app application this that with have really please use using used get got one make' +
+  ' hai hain tha thi the mera meri mere aap aapka aapki aapke ka ki ke mein ne ko se aur bhi raha rahi rahe ho nahi kya kab yeh woh isne bahut bohot bilkul kuch kabhi wala wali wale kar karna diya gaya hua upar neeche andar').split(' ').filter(Boolean));
 
 export function keywordThemes(reviews, limit = 10) {
   const counts = new Map();
