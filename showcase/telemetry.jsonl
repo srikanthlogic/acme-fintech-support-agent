@@ -1,0 +1,5 @@
+{"ts": "2026-12-13T22:56:04.490Z", "agent": "sentiment-watch", "method": "GET", "path": "/v2/me/credits?", "status": 200, "latencyMs": 417, "credits": 0, "attempt": 1}
+{"ts": "2026-12-13T22:56:04.812Z", "agent": "sentiment-watch", "method": "GET", "path": "/v2/apps/com.phonepe.app?country,lang", "status": 200, "latencyMs": 315, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:05.152Z", "agent": "sentiment-watch", "method": "GET", "path": "/v2/apps/com.phonepe.app/reviews?score,num,sort,replies,country,lang", "status": 200, "latencyMs": 320, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:05.487Z", "agent": "sentiment-watch", "method": "GET", "path": "/v2/apps/com.phonepe.app/reviews?score,num,sort,replies,country,lang", "status": 200, "latencyMs": 316, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:05.857Z", "agent": "sentiment-watch", "method": "GET", "path": "/v2/me/credits?", "status": 200, "latencyMs": 361, "credits": 0, "attempt": 1}

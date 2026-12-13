@@ -1,0 +1,15 @@
+{
+  "name": "acme-fintech-support-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Acme Fintech Support's PlayPulse agent: Watches a payments app (PhonePe, IN/en): pulls the newest 1- and 2-star reviews, clusters complaint themes from the text, checks developer-reply coverage, and writes a support queue ranked by thumbs-up.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node agent.mjs",
+    "dry-run": "node agent.mjs --dry-run"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
