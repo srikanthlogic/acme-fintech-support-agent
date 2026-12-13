@@ -1,7 +1,7 @@
 # Sentiment watch — acme-fintech-support
 
 Sample customer agent run against the live PlayPulse API. App: `com.phonepe.app` (IN/en).
-Generated: 2026-12-13T22:56:04.072Z
+Generated: 2026-12-13T23:00:59.979Z
 
 ## App snapshot
 
@@ -11,7 +11,7 @@ Generated: 2026-12-13T22:56:04.072Z
 
 ## 1-star reviews (newest page, n=50)
 
-Top complaint themes (from review text): `hai` ×13, `bad` ×10, `aap` ×8, `bank` ×7, `money` ×7, `customer` ×7, `mera` ×6, `issue` ×5, `even` ×5, `phonepe` ×5
+Top complaint themes (from review text): `bad` ×10, `bank` ×7, `money` ×7, `customer` ×7, `issue` ×5, `even` ×5, `phonepe` ×5, `payment` ×5, `phone` ×5, `paisa` ×5
 
 By app version: 26.11.13.0 ×29, 26.11.27.0 ×4, 4.1.40 ×1, 26.10.23.0 ×1, 26.07.03.0 ×1
 
@@ -27,7 +27,7 @@ Highest thumbs-up reports (support queue; usernames omitted):
 
 ## 2-star reviews (newest page, n=50)
 
-Top complaint themes (from review text): `good` ×13, `payment` ×7, `hai` ×6, `slow` ×5, `any` ×5, `phone` ×5, `cashback` ×4, `phonepe` ×4, `apps` ×4, `pay` ×4
+Top complaint themes (from review text): `good` ×13, `payment` ×7, `slow` ×5, `any` ×5, `phone` ×5, `cashback` ×4, `phonepe` ×4, `apps` ×4, `pay` ×4, `experience` ×3
 
 By app version: 26.11.13.0 ×29, 26.10.09.0 ×2, 25.08.22.0 ×1, 26.11.27.0 ×1, 26.06.12.0 ×1
 
@@ -49,4 +49,4 @@ Highest thumbs-up reports (support queue; usernames omitted):
 
 ## Credits
 
-Balance before: 499979 → after: 499976 (plan scale). This run's agent-side telemetry is in telemetry.jsonl.
+Balance before: 499976 → after: 499973 (plan scale). This run's agent-side telemetry is in telemetry.jsonl.
