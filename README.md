@@ -1,3 +1,5 @@
+> **TEST REPO — scheduled for deletion (2026-12-13).** This was a PlayPulse demo customer agent used for a one-off live showcase. The showcase is preserved in the PlayPulse repo (docs/demo.html) and the agent source in examples/agents/. This repository will be deleted; do not fork or depend on it.
+
 # Acme Fintech Support — Sentiment Watch
 
 A sample customer agent built on [PlayPulse](https://github.com/srikanthlogic/PlayPulse) (the Google Play sentiment API). Demo customer org: `acme-fintech-support` — this repository is that customer's agent codebase, with its own OpenCode session (see `opencode.json` / `AGENTS.md`) and a live showcase at <https://srikanthlogic.github.io/acme-fintech-support-agent/>.
